@@ -1,0 +1,731 @@
+{
+  "method": "KMeans по поведению и привычкам (k=5), демография — описание",
+  "silhouette": 0.0686,
+  "n_users": 28546,
+  "k": 5,
+  "personas": [
+    {
+      "id": "P1",
+      "cluster": 0,
+      "name": "Хип-хоп драйв · скептики",
+      "subtitle": "индивидуальный",
+      "rating_label": "скептики",
+      "size": 7357,
+      "share_pct": 25.8,
+      "top_genre": "Rap",
+      "trait": {
+        "lift": 1.56,
+        "column": "plan",
+        "value": "Individual",
+        "share_pct": 25.1
+      },
+      "genres": [
+        {
+          "genre": "Rap",
+          "share_pct": 16.9,
+          "lift": 1.01
+        },
+        {
+          "genre": "Pop",
+          "share_pct": 16.9,
+          "lift": 1.03
+        },
+        {
+          "genre": "Classical",
+          "share_pct": 16.8,
+          "lift": 0.94
+        }
+      ],
+      "gender_mix": [
+        [
+          "Others",
+          33.7
+        ],
+        [
+          "Female",
+          33.2
+        ],
+        [
+          "Male",
+          33.1
+        ]
+      ],
+      "age_mix": [
+        [
+          "35~60",
+          33.9
+        ],
+        [
+          "12~20",
+          33.3
+        ],
+        [
+          "20~35",
+          32.6
+        ],
+        [
+          "6~12",
+          0.1
+        ],
+        [
+          "60+",
+          0.0
+        ]
+      ],
+      "plan_mix": [
+        [
+          "Student",
+          25.5
+        ],
+        [
+          "Individual",
+          25.1
+        ],
+        [
+          "Family",
+          24.6
+        ],
+        [
+          "Free",
+          24.6
+        ],
+        [
+          "Premium",
+          0.2
+        ]
+      ],
+      "mood": [
+        [
+          "Relaxation and stress relief",
+          33.8
+        ],
+        [
+          "Social gatherings or parties",
+          33.3
+        ]
+      ],
+      "device": [
+        [
+          "Computer or laptop",
+          25.9
+        ],
+        [
+          "Smart speakers or voice assistants",
+          25.4
+        ]
+      ],
+      "time_slot": [
+        [
+          "Evening",
+          25.2
+        ],
+        [
+          "Afternoon",
+          25.1
+        ]
+      ],
+      "discovery": [
+        [
+          "Playlists",
+          50.1
+        ],
+        [
+          "Recommendations",
+          49.8
+        ]
+      ],
+      "listening_freq": [
+        [
+          "Rarely",
+          20.7
+        ],
+        [
+          "Never",
+          19.9
+        ],
+        [
+          "Once a week",
+          19.8
+        ]
+      ],
+      "avg_rating": 1.48,
+      "free_share_pct": 24.6,
+      "podcast_share_pct": 51.1,
+      "premium_willing_pct": 49.4,
+      "genre_lift": 1.01,
+      "rank": 1
+    },
+    {
+      "id": "P2",
+      "cluster": 1,
+      "name": "Рок-комьюнити · плейлисты",
+      "subtitle": "",
+      "rating_label": null,
+      "size": 5681,
+      "share_pct": 19.9,
+      "top_genre": "Rock",
+      "trait": {
+        "lift": 2.41,
+        "column": "discovery_method",
+        "value": "Playlists",
+        "share_pct": 100.0
+      },
+      "genres": [
+        {
+          "genre": "Rock",
+          "share_pct": 17.0,
+          "lift": 1.31
+        },
+        {
+          "genre": "Melody",
+          "share_pct": 16.9,
+          "lift": 0.84
+        },
+        {
+          "genre": "Rap",
+          "share_pct": 16.7,
+          "lift": 1.0
+        }
+      ],
+      "gender_mix": [
+        [
+          "Female",
+          33.9
+        ],
+        [
+          "Male",
+          33.3
+        ],
+        [
+          "Others",
+          32.8
+        ]
+      ],
+      "age_mix": [
+        [
+          "20~35",
+          33.6
+        ],
+        [
+          "35~60",
+          33.2
+        ],
+        [
+          "12~20",
+          33.1
+        ],
+        [
+          "60+",
+          0.1
+        ],
+        [
+          "6~12",
+          0.1
+        ]
+      ],
+      "plan_mix": [
+        [
+          "Free",
+          25.4
+        ],
+        [
+          "Student",
+          25.3
+        ],
+        [
+          "Family",
+          24.6
+        ],
+        [
+          "Individual",
+          24.3
+        ],
+        [
+          "Premium",
+          0.4
+        ]
+      ],
+      "mood": [
+        [
+          "Sadness or melancholy",
+          33.5
+        ],
+        [
+          "Relaxation and stress relief",
+          33.3
+        ]
+      ],
+      "device": [
+        [
+          "Tablet",
+          25.6
+        ],
+        [
+          "Computer or laptop",
+          25.4
+        ]
+      ],
+      "time_slot": [
+        [
+          "Morning",
+          25.5
+        ],
+        [
+          "Night",
+          24.9
+        ]
+      ],
+      "discovery": [
+        [
+          "Playlists",
+          100.0
+        ]
+      ],
+      "listening_freq": [
+        [
+          "Daily",
+          20.3
+        ],
+        [
+          "Several times a week",
+          20.2
+        ],
+        [
+          "Rarely",
+          19.8
+        ]
+      ],
+      "avg_rating": 4.02,
+      "free_share_pct": 25.4,
+      "podcast_share_pct": 49.9,
+      "premium_willing_pct": 49.7,
+      "genre_lift": 1.31,
+      "rank": 2
+    },
+    {
+      "id": "P4",
+      "cluster": 3,
+      "name": "Хип-хоп драйв · рекомендации",
+      "subtitle": "",
+      "rating_label": null,
+      "size": 5507,
+      "share_pct": 19.3,
+      "top_genre": "Rap",
+      "trait": {
+        "lift": 2.0,
+        "column": "discovery_method",
+        "value": "Recommendations",
+        "share_pct": 100.0
+      },
+      "genres": [
+        {
+          "genre": "Rap",
+          "share_pct": 17.9,
+          "lift": 1.07
+        },
+        {
+          "genre": "Classical",
+          "share_pct": 17.2,
+          "lift": 0.96
+        },
+        {
+          "genre": "Jazz",
+          "share_pct": 16.7,
+          "lift": 1.5
+        }
+      ],
+      "gender_mix": [
+        [
+          "Male",
+          33.7
+        ],
+        [
+          "Female",
+          33.4
+        ],
+        [
+          "Others",
+          32.9
+        ]
+      ],
+      "age_mix": [
+        [
+          "35~60",
+          33.9
+        ],
+        [
+          "20~35",
+          33.8
+        ],
+        [
+          "12~20",
+          32.3
+        ],
+        [
+          "6~12",
+          0.0
+        ],
+        [
+          "60+",
+          0.0
+        ]
+      ],
+      "plan_mix": [
+        [
+          "Family",
+          26.6
+        ],
+        [
+          "Student",
+          25.2
+        ],
+        [
+          "Individual",
+          24.7
+        ],
+        [
+          "Free",
+          23.4
+        ],
+        [
+          "Premium",
+          0.1
+        ]
+      ],
+      "mood": [
+        [
+          "Social gatherings or parties",
+          34.0
+        ],
+        [
+          "Sadness or melancholy",
+          33.7
+        ]
+      ],
+      "device": [
+        [
+          "Computer or laptop",
+          26.0
+        ],
+        [
+          "Tablet",
+          25.4
+        ]
+      ],
+      "time_slot": [
+        [
+          "Afternoon",
+          25.5
+        ],
+        [
+          "Evening",
+          25.3
+        ]
+      ],
+      "discovery": [
+        [
+          "Recommendations",
+          100.0
+        ]
+      ],
+      "listening_freq": [
+        [
+          "Daily",
+          20.4
+        ],
+        [
+          "Once a week",
+          20.0
+        ],
+        [
+          "Rarely",
+          19.9
+        ]
+      ],
+      "avg_rating": 4.01,
+      "free_share_pct": 23.4,
+      "podcast_share_pct": 50.8,
+      "premium_willing_pct": 49.5,
+      "genre_lift": 1.07,
+      "rank": 3
+    },
+    {
+      "id": "P3",
+      "cluster": 2,
+      "name": "Романтики · фанаты рекомендаций",
+      "subtitle": "по ситуации",
+      "rating_label": "фанаты рекомендаций",
+      "size": 5041,
+      "share_pct": 17.7,
+      "top_genre": "Melody",
+      "trait": {
+        "lift": 2.84,
+        "column": "listening_freq",
+        "value": "Context only",
+        "share_pct": 98.7
+      },
+      "genres": [
+        {
+          "genre": "Melody",
+          "share_pct": 25.2,
+          "lift": 1.39
+        },
+        {
+          "genre": "Classical",
+          "share_pct": 17.9,
+          "lift": 1.11
+        },
+        {
+          "genre": "Pop",
+          "share_pct": 15.1,
+          "lift": 1.02
+        }
+      ],
+      "gender_mix": [
+        [
+          "Female",
+          49.3
+        ],
+        [
+          "Male",
+          47.9
+        ],
+        [
+          "Others",
+          2.8
+        ]
+      ],
+      "age_mix": [
+        [
+          "20~35",
+          46.7
+        ],
+        [
+          "12~20",
+          22.6
+        ],
+        [
+          "35~60",
+          10.7
+        ],
+        [
+          "60+",
+          10.1
+        ],
+        [
+          "6~12",
+          10.0
+        ]
+      ],
+      "plan_mix": [
+        [
+          "Free",
+          67.6
+        ],
+        [
+          "Premium",
+          32.4
+        ]
+      ],
+      "mood": [
+        [
+          "Relaxation and stress relief",
+          50.2
+        ],
+        [
+          "Uplifting and motivational",
+          26.7
+        ]
+      ],
+      "device": [
+        [
+          "Smartphone",
+          56.2
+        ],
+        [
+          "Computer or laptop",
+          25.1
+        ]
+      ],
+      "time_slot": [
+        [
+          "Night",
+          52.5
+        ],
+        [
+          "Afternoon",
+          23.9
+        ]
+      ],
+      "discovery": [
+        [
+          "Recommendations",
+          51.2
+        ],
+        [
+          "Playlists",
+          24.4
+        ]
+      ],
+      "listening_freq": [
+        [
+          "Context only",
+          98.7
+        ],
+        [
+          "Several times a week",
+          0.3
+        ],
+        [
+          "Rarely",
+          0.3
+        ]
+      ],
+      "avg_rating": 4.4,
+      "free_share_pct": 67.6,
+      "podcast_share_pct": 23.4,
+      "premium_willing_pct": 33.0,
+      "genre_lift": 1.39,
+      "rank": 4
+    },
+    {
+      "id": "P5",
+      "cluster": 4,
+      "name": "Романтики · мотивация",
+      "subtitle": "",
+      "rating_label": null,
+      "size": 4960,
+      "share_pct": 17.4,
+      "top_genre": "Melody",
+      "trait": {
+        "lift": 2.94,
+        "column": "mood_primary",
+        "value": "Uplifting and motivational",
+        "share_pct": 28.5
+      },
+      "genres": [
+        {
+          "genre": "Melody",
+          "share_pct": 25.1,
+          "lift": 1.36
+        },
+        {
+          "genre": "Classical",
+          "share_pct": 19.2,
+          "lift": 1.17
+        },
+        {
+          "genre": "Rap",
+          "share_pct": 14.8,
+          "lift": 0.97
+        }
+      ],
+      "gender_mix": [
+        [
+          "Female",
+          50.0
+        ],
+        [
+          "Male",
+          46.7
+        ],
+        [
+          "Others",
+          3.4
+        ]
+      ],
+      "age_mix": [
+        [
+          "20~35",
+          44.1
+        ],
+        [
+          "12~20",
+          22.6
+        ],
+        [
+          "35~60",
+          12.8
+        ],
+        [
+          "60+",
+          10.6
+        ],
+        [
+          "6~12",
+          9.9
+        ]
+      ],
+      "plan_mix": [
+        [
+          "Free",
+          67.2
+        ],
+        [
+          "Premium",
+          32.8
+        ]
+      ],
+      "mood": [
+        [
+          "Relaxation and stress relief",
+          46.8
+        ],
+        [
+          "Uplifting and motivational",
+          28.5
+        ]
+      ],
+      "device": [
+        [
+          "Smartphone",
+          54.8
+        ],
+        [
+          "Computer or laptop",
+          25.6
+        ]
+      ],
+      "time_slot": [
+        [
+          "Night",
+          50.0
+        ],
+        [
+          "Morning",
+          25.2
+        ]
+      ],
+      "discovery": [
+        [
+          "Recommendations",
+          51.1
+        ],
+        [
+          "Playlists",
+          24.9
+        ]
+      ],
+      "listening_freq": [
+        [
+          "Context only",
+          97.3
+        ],
+        [
+          "Never",
+          0.6
+        ],
+        [
+          "Daily",
+          0.6
+        ]
+      ],
+      "avg_rating": 2.53,
+      "free_share_pct": 67.2,
+      "podcast_share_pct": 24.1,
+      "premium_willing_pct": 33.8,
+      "genre_lift": 1.36,
+      "rank": 5
+    }
+  ]
+}

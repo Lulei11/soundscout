@@ -1,0 +1,29 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Large generated data/models (rebuild with run_all.bat)
+data/raw/
+data/clean/
+models/
+reports/tables/
+
+# Logs/temp
+reports/*.log
+reports/*.err.log
+*.tmp

@@ -1,0 +1,13 @@
+.git
+.gitignore
+__pycache__
+*.pyc
+.pytest_cache
+.ipynb_checkpoints
+notebooks
+reports/dashboard.log
+reports/dashboard.err.log
+reports/*.png.tmp
+.env
+.venv
+venv

@@ -1,0 +1,54 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Rebuild data and models
+        run: |
+          python -m src.prepare_data
+          python -m src.train_models
+
+      - name: Product layer + reports
+        run: |
+          python -m src.product_analysis
+          python -m src.hypotheses
+          python -m src.make_report
+          python -m src.landing
+
+      - name: Tests
+        run: python -m pytest -q
+
+      - name: Upload reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: soundscout-reports
+          path: |
+            reports/report.html
+            reports/insights.md
+            reports/product_insights.md
+            reports/hypotheses.md
+            reports/hypotheses.json
+            reports/model_metrics.json
+            landing.html
+          if-no-files-found: ignore

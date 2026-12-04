@@ -1,0 +1,184 @@
+{
+  "generated_at": "2026-12-03 11:24:04",
+  "models": {
+    "user_genre_classifier": {
+      "task": "predict favourite genre from demographics + listening habits",
+      "n_train": 22078,
+      "n_test": 5520,
+      "classes": [
+        "Classical",
+        "Electronic/Dance",
+        "Jazz",
+        "K-Pop",
+        "Melody",
+        "Old Songs",
+        "Pop",
+        "Rap",
+        "Rock"
+      ],
+      "scores": {
+        "accuracy": 0.2033,
+        "balanced_accuracy": 0.1326,
+        "macro_f1": 0.1255,
+        "weighted_f1": 0.187,
+        "baseline_accuracy": 0.2013,
+        "baseline_macro_f1": 0.0372,
+        "accuracy_lift_pp": 0.2,
+        "macro_f1_lift_pct": 237.1,
+        "fit_seconds": 1.7
+      },
+      "top_features": {
+        "rec_rating": 0.079,
+        "listening_freq_Context only": 0.041,
+        "age_index": 0.035,
+        "discovery_method_Recommendations": 0.028,
+        "gender_Female": 0.028,
+        "mood_primary_Relaxation and stress relief": 0.027
+      }
+    },
+    "track_popularity_regressor": {
+      "task": "predict track popularity (0-100) from audio features + genre",
+      "n_train": 22681,
+      "n_test": 5671,
+      "scores": {
+        "r2": 0.1902,
+        "mae": 17.9,
+        "rmse": 21.42,
+        "baseline_mae": 19.95,
+        "fit_seconds": 35.4
+      },
+      "top_features": {
+        "release_year": 0.279,
+        "playlist_genre_edm": 0.105,
+        "instrumentalness": 0.09,
+        "loudness": 0.074,
+        "energy": 0.054,
+        "duration_min": 0.052
+      }
+    },
+    "track_hit_classifier": {
+      "task": "classify a track as a hit (popularity >= 70)",
+      "n_train": 22681,
+      "n_test": 5671,
+      "scores": {
+        "roc_auc": 0.7764,
+        "average_precision": 0.2549,
+        "accuracy": 0.9064,
+        "baseline_accuracy": 0.9071,
+        "hit_rate_test": 0.0929,
+        "fit_seconds": 1.5
+      },
+      "top_features": {
+        "loudness": 0.096,
+        "energy": 0.086,
+        "danceability": 0.086,
+        "tempo": 0.085,
+        "duration_min": 0.08,
+        "acousticness": 0.079
+      }
+    },
+    "track_genre_classifier": {
+      "task": "recognise playlist genre from audio features",
+      "n_train": 22681,
+      "n_test": 5671,
+      "scores": {
+        "accuracy": 0.5615,
+        "balanced_accuracy": 0.5567,
+        "macro_f1": 0.5514,
+        "baseline_accuracy": 0.1904,
+        "fit_seconds": 1.7
+      },
+      "top_features": {
+        "speechiness": 0.137,
+        "tempo": 0.134,
+        "danceability": 0.126,
+        "energy": 0.097,
+        "duration_min": 0.087,
+        "valence": 0.087
+      }
+    },
+    "track_clusters": {
+      "task": "segment tracks by audio features",
+      "k": 5,
+      "silhouette": 0.1326,
+      "clusters": [
+        {
+          "cluster": 0,
+          "tracks": 4285,
+          "popularity": 41.63,
+          "danceability": 0.6,
+          "energy": 0.43,
+          "valence": 0.39,
+          "acousticness": 0.52,
+          "instrumentalness": 0.1,
+          "tempo": 112.67,
+          "duration_min": 3.76,
+          "dominant_genre": "r&b",
+          "label": "R&B · energy 0.43 · valence 0.39"
+        },
+        {
+          "cluster": 1,
+          "tracks": 4025,
+          "popularity": 40.2,
+          "danceability": 0.72,
+          "energy": 0.67,
+          "valence": 0.55,
+          "acousticness": 0.18,
+          "instrumentalness": 0.01,
+          "tempo": 120.92,
+          "duration_min": 3.62,
+          "dominant_genre": "rap",
+          "label": "RAP · energy 0.67 · valence 0.55"
+        },
+        {
+          "cluster": 2,
+          "tracks": 7742,
+          "popularity": 38.27,
+          "danceability": 0.54,
+          "energy": 0.8,
+          "valence": 0.39,
+          "acousticness": 0.07,
+          "instrumentalness": 0.03,
+          "tempo": 132.44,
+          "duration_min": 3.8,
+          "dominant_genre": "rock",
+          "label": "ROCK · energy 0.80 · valence 0.39"
+        },
+        {
+          "cluster": 3,
+          "tracks": 9936,
+          "popularity": 41.19,
+          "danceability": 0.73,
+          "energy": 0.73,
+          "valence": 0.67,
+          "acousticness": 0.14,
+          "instrumentalness": 0.02,
+          "tempo": 114.57,
+          "duration_min": 3.72,
+          "dominant_genre": "latin",
+          "label": "LATIN · energy 0.73 · valence 0.67"
+        },
+        {
+          "cluster": 4,
+          "tracks": 2364,
+          "popularity": 29.42,
+          "danceability": 0.66,
+          "energy": 0.78,
+          "valence": 0.39,
+          "acousticness": 0.07,
+          "instrumentalness": 0.74,
+          "tempo": 125.28,
+          "duration_min": 4.22,
+          "dominant_genre": "edm",
+          "label": "EDM · energy 0.78 · valence 0.39"
+        }
+      ]
+    }
+  },
+  "headline": [
+    "track_genre_classifier",
+    "track_popularity_regressor",
+    "track_hit_classifier"
+  ],
+  "comment": "The taste model barely beats the majority-class baseline: in this survey, favourite genre is almost independent of gender, age and habits (a useful negative result — recommend from behaviour, not demographics). Audio features identify playlist genre well (~3x the baseline) and flag likely hits with solid ROC-AUC, but they explain only ~20% of popularity variance: hits come from artist, playlist placement and marketing."
+}
